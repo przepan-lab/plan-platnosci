@@ -2,6 +2,8 @@
 
 Prosta aplikacja do planowania płatności i przeglądania historii. Kod pochodzi z opublikowanej wersji 18 w ChatGPT Sites.
 
+**[Otwórz Plan płatności](https://przepan-lab.github.io/plan-platnosci/)**
+
 ## Uruchomienie lokalne
 
 W katalogu repozytorium uruchom poniższe polecenie. Wystarczy Python 3.
