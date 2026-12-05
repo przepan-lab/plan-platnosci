@@ -1,0 +1,13 @@
+# Plan płatności
+
+Prosta aplikacja do planowania płatności i przeglądania historii. Kod pochodzi z opublikowanej wersji 18 w ChatGPT Sites.
+
+## Uruchomienie lokalne
+
+W katalogu repozytorium uruchom poniższe polecenie. Wystarczy Python 3.
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
+```
+
+Otwórz [http://127.0.0.1:8765/](http://127.0.0.1:8765/). Aplikacja zapisuje plan i historię w przeglądarce dla danego adresu. Do przenoszenia danych służą przyciski **Zapisz kopię** i **Wczytaj kopię**. Kopie JSON i eksporty CSV przechowuj poza repozytorium.
