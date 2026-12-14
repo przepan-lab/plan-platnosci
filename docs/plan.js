@@ -34,7 +34,6 @@ function render(){
       if (item.billingMonth) {
         item.billingMonth = nextMonth(item.billingMonth + '-01').slice(0, -3);
       }
-      item.cents = 0;
       delete item.paid;
       save();
     };
